@@ -1,0 +1,26 @@
+---
+id: "69aad4478adc91350959bfa0"
+name: "secondFunction"
+collectionName: "SecondCollection"
+description: "Second function description"
+code: "function second() { return 'second'; }"
+responseDescription: "Returns second result"
+parameters:
+- name: "flag"
+  type: "BOOLEAN"
+  required: true
+  description: "A boolean flag"
+  properties: null
+  items: null
+- name: "items"
+  type: "ARRAY"
+  required: false
+  description: "List of items"
+  properties: null
+  items:
+    name: ""
+    type: "STRING"
+    required: false
+    description: "Item description"
+    properties: null
+    items: null

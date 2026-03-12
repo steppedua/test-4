@@ -1,0 +1,16 @@
+---
+id: "node-func-1"
+nodeName: "First Function Node"
+nodeType: "FUNCTION"
+position:
+  x: 100
+  "y": 200
+nextStep: null
+parameters: !<FUNCTION>
+  functionId: "69aad4478adc91350959bf9d"
+  isTool: false
+  isSystem: false
+  parameters:
+    param1: !<STRING>
+      value: "value1"
+      filledAi: false

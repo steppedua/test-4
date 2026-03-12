@@ -1,0 +1,14 @@
+---
+id: "69aad4478adc91350959bf9e"
+name: "anotherFirstFunction"
+collectionName: "FirstCollection"
+description: "Another first function description"
+code: "function anotherFirst() { return 'another-first'; }"
+responseDescription: "Returns another first result"
+parameters:
+- name: "count"
+  type: "NUMBER"
+  required: true
+  description: "A number param"
+  properties: null
+  items: null

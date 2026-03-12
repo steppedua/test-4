@@ -1,8 +1,8 @@
 ---
-exportVersion: "1"
-exportedAt: "2026-03-11T10:29:09.232211Z"
-projectId: "my-test-project"
-projectName: "my-test-project"
+exportVersion: "1.0"
+exportedAt: "2026-03-06T13:19:05.046498Z"
+projectId: "test-project"
+projectName: "test-project"
 accountId: 1000001
 language: null
 timezone: null

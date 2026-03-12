@@ -1,0 +1,10 @@
+---
+id: "node-code-2"
+nodeName: "Second Code Node"
+nodeType: "CODE"
+position:
+  x: 300
+  "y": 400
+nextStep: null
+parameters: !<CODE>
+  code: "console.log('second');"
