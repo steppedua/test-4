@@ -1,1 +1,0 @@
-function first() { return 'first'; }

@@ -1,1 +1,0 @@
-function anotherSecond() { return 'another-second'; }
